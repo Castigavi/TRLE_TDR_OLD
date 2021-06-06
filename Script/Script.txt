@@ -1,0 +1,64 @@
+﻿;--------------------------------------
+; Platform Definitions
+;--------------------------------------
+
+[PSXExtensions]
+Level= .PSX
+Cut= .CUT
+FMV= .FMV
+
+[PCExtensions]
+Level= .TR4
+Cut= .TR4
+FMV= .BIK
+
+;--------------------------------------
+; Language Filenames
+;--------------------------------------
+
+[Language]
+File= 0, ENGLISH.TXT
+
+;--------------------------------------
+; Options
+;--------------------------------------
+
+[Options]
+Title= ENABLED
+PlayAnyLevel= ENABLED
+LoadSave= ENABLED
+FlyCheat= ENABLED
+Plugin= 1, Plugin_AutomaticFov, IGNORE
+Plugin= 2, Plugin_ChocolateFanFlareSFX, IGNORE
+Plugin= 3, Plugin_ClassicInventory, IGNORE
+Plugin= 4, Plugin_SlopeFix, IGNORE
+
+;--------------------------------------
+; Title
+;--------------------------------------
+
+[Title]
+WindowTitle=	Tomb Raider: The Dark Renaissance
+#INCLUDE		"Title.txt"
+
+;--------------------------------------
+; Levels
+;--------------------------------------
+
+[Level]
+WindowTitle=	Tomb Raider: The Dark Renaissance
+Name= Castle Kriegler
+Level= DATA\KRIEGLER, 1
+LoadCamera= 0, 0, 0, 0, 0, 0, 0
+Horizon= ENABLED
+
+[Level]
+WindowTitle=	Tomb Raider: The Dark Renaissance
+Name= TECHDEMO_Lara
+Level= DATA\DEMO1, 110
+LoadCamera= 0, 0, 0, 0, 0, 0, 0
+Horizon= ENABLED
+
+#INCLUDE "Animations_General.txt"
+#INCLUDE "Animations_WallClimbing.txt"
+#INCLUDE "Animations_CrawlspaceFlexibility.txt"
