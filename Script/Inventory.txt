@@ -15,6 +15,7 @@ Customize=	CUST_CINV_TEXT, CINV_TXT_ITEM_QTY_ACTIVE,500,550,-1,-1, CINV_TXT_ALIG
 ;================================================================================================
 ;ITEMS
 ;================================================================================================
+Customize= 		CUST_FLARE, FFL_ADD_SPARKS + FFL_ADD_SMOKE_TO_SPARKS + FFL_ADD_GLOW_LIGHT, 60, 255, 96, 72, 24
 
 GlobalTrigger= 1001, FGT_SINGLE_SHOT, GT_ALWAYS, IGNORE, IGNORE, 1001, IGNORE
 TriggerGroup= 1001, $012000, 702, $178,> ; Set the number of NEW001 to 1
@@ -53,7 +54,7 @@ Customize= CUST_CINV_ITEM_ANIMATION, CINV_ITEM_BIGMEDI,>
 	
 ; ----- TR2-3 Flares
 Customize= CUST_CINV_ITEM_DISPLAY, CINV_ITEM_FLARE_INV,>
-	CINV_DISPLAY_IDLE, -1, 16, -1, CINV_FALSE, -1, 180, -1, CINV_FALSE, -1, -1, -1, -1,>
+	CINV_DISPLAY_IDLE, -1, 16, -1, CINV_FALSE, -1, 0, -1, CINV_FALSE, -1, -1, -1, -1,>
 	CINV_DISPLAY_ACTIVE, -1, -1, -1, CINV_FALSE, 45, 160, -1, CINV_FALSE, -35, -1, -1, -1
 	
 Customize= CUST_CINV_ITEM_ANIMATION, CINV_ITEM_FLARE_INV,>
