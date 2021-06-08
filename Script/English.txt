@@ -373,4 +373,5 @@ THE LAST STRING ENTRY
 2: Plugin_ChocolateFanFlareSFX
 3: Plugin_ClassicInventory
 4: Plugin_SlopeFix
+5: Game
 

@@ -1,4 +1,8 @@
-﻿;--------------------------------------
+﻿
+; 1-1000 = range of TRIGGERGROUPS and GLOBALTRIGGERS reserved for GLOBAL scripts
+; 1-99 = range of ORGANIZERS, PARAMETERS and other STUFF reserved for GLOBAL scripts
+
+;--------------------------------------
 ; Platform Definitions
 ;--------------------------------------
 
@@ -48,17 +52,18 @@ WindowTitle=	Tomb Raider: The Dark Renaissance
 [Level]
 WindowTitle=	Tomb Raider: The Dark Renaissance
 Name= Castle Kriegler
-Level= DATA\KRIEGLER, 1
+Level= DATA\KRIEGLER, 001
 LoadCamera= 0, 0, 0, 0, 0, 0, 0
 Horizon= ENABLED
 
 [Level]
 WindowTitle=	Tomb Raider: The Dark Renaissance
 Name= TECHDEMO_Lara
-Level= DATA\DEMO1, 110
+Level= DATA\DEMO1, 001
 LoadCamera= 0, 0, 0, 0, 0, 0, 0
 Horizon= ENABLED
 
 #INCLUDE "Animations_General.txt"
 #INCLUDE "Animations_WallClimbing.txt"
 #INCLUDE "Animations_CrawlspaceFlexibility.txt"
+#INCLUDE "Inventory.txt"
