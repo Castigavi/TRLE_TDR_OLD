@@ -56,11 +56,11 @@ EXAMINE
 \x14 Select Ammo
 \x14 Select Option
 \x14 Combine
-Uzi
-Pistols
+Scorpion-X
+Vector R-35
 Shotgun
-Revolver
-Revolver + LaserSight
+Desert Ranger
+Desert Ranger + LaserSight
 Crossbow
 Crossbow + LaserSight
 Grenade Gun
