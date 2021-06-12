@@ -3,27 +3,27 @@
   <SoundInfos>
     <WadSoundInfo>
       <Id>23</Id>
-      <Name>PICKUP_WOOSH</Name>
+      <Name>MENU_WOOSH</Name>
       <Volume>75</Volume>
       <RangeInSectors>10</RangeInSectors>
       <Chance>100</Chance>
-      <PitchFactor>-50</PitchFactor>
+      <PitchFactor>0</PitchFactor>
       <DisablePanning>true</DisablePanning>
       <RandomizePitch>false</RandomizePitch>
       <RandomizeVolume>false</RandomizeVolume>
       <LoopBehaviour>None</LoopBehaviour>
       <Samples>
         <WadSample>
-          <FileName>pickup_woosh.wav</FileName>
+          <FileName>menu_woosh.wav</FileName>
         </WadSample>
       </Samples>
-      <Global>false</Global>
+      <Global>true</Global>
       <Indexed>false</Indexed>
     </WadSoundInfo>
     <WadSoundInfo>
       <Id>108</Id>
-      <Name>MENU_ROTATE</Name>
-      <Volume>20</Volume>
+      <Name>MENU_CANCEL</Name>
+      <Volume>25</Volume>
       <RangeInSectors>10</RangeInSectors>
       <Chance>100</Chance>
       <PitchFactor>0</PitchFactor>
@@ -33,7 +33,7 @@
       <LoopBehaviour>None</LoopBehaviour>
       <Samples>
         <WadSample>
-          <FileName>menu_rotate.wav</FileName>
+          <FileName>menu_choose.wav</FileName>
         </WadSample>
       </Samples>
       <Global>true</Global>
@@ -41,8 +41,8 @@
     </WadSoundInfo>
     <WadSoundInfo>
       <Id>109</Id>
-      <Name>MENU_SELECT</Name>
-      <Volume>30</Volume>
+      <Name>MENU_ACCEPT</Name>
+      <Volume>50</Volume>
       <RangeInSectors>10</RangeInSectors>
       <Chance>100</Chance>
       <PitchFactor>20</PitchFactor>
@@ -60,8 +60,8 @@
     </WadSoundInfo>
     <WadSoundInfo>
       <Id>111</Id>
-      <Name>MENU_CHOOSE</Name>
-      <Volume>35</Volume>
+      <Name>MENU_ROTATE</Name>
+      <Volume>50</Volume>
       <RangeInSectors>10</RangeInSectors>
       <Chance>100</Chance>
       <PitchFactor>0</PitchFactor>
@@ -71,7 +71,7 @@
       <LoopBehaviour>None</LoopBehaviour>
       <Samples>
         <WadSample>
-          <FileName>menu_choose.wav</FileName>
+          <FileName>menu_rotate.wav</FileName>
         </WadSample>
       </Samples>
       <Global>true</Global>
@@ -95,6 +95,25 @@
       </Samples>
       <Global>true</Global>
       <Indexed>true</Indexed>
+    </WadSoundInfo>
+    <WadSoundInfo>
+      <Id>349</Id>
+      <Name>MENU_RING</Name>
+      <Volume>100</Volume>
+      <RangeInSectors>10</RangeInSectors>
+      <Chance>100</Chance>
+      <PitchFactor>0</PitchFactor>
+      <DisablePanning>false</DisablePanning>
+      <RandomizePitch>false</RandomizePitch>
+      <RandomizeVolume>false</RandomizeVolume>
+      <LoopBehaviour>None</LoopBehaviour>
+      <Samples>
+        <WadSample>
+          <FileName>menu_ring1.wav</FileName>
+        </WadSample>
+      </Samples>
+      <Global>true</Global>
+      <Indexed>false</Indexed>
     </WadSoundInfo>
   </SoundInfos>
 </WadSounds>

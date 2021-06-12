@@ -1,5 +1,5 @@
 ﻿
-; 1-1000 = range of TRIGGERGROUPS and GLOBALTRIGGERS reserved for GLOBAL scripts
+; 1-100 = range of TRIGGERGROUPS, GLOBALTRIGGERS and MultEnvConditions reserved for ANIMATIONS
 ; 1-99 = range of ORGANIZERS, PARAMETERS and other STUFF reserved for GLOBAL scripts
 
 ;--------------------------------------
@@ -51,19 +51,19 @@ WindowTitle=	Tomb Raider: The Dark Renaissance
 
 [Level]
 WindowTitle=	Tomb Raider: The Dark Renaissance
-Name= Castle Kriegler
-Level= DATA\KRIEGLER, 001
-LoadCamera= 0, 0, 0, 0, 0, 0, 0
-Horizon= ENABLED
-
-[Level]
-WindowTitle=	Tomb Raider: The Dark Renaissance
-Name= TECHDEMO_Lara
-Level= DATA\DEMO1, 001
-LoadCamera= 0, 0, 0, 0, 0, 0, 0
-Horizon= ENABLED
+Name=			TECHDEMO_Lara
+Level=			DATA\DEMO1, 001
+LoadCamera=		100352,-781,982,100352,-585,2048,1
+Horizon=		ENABLED
 
 #INCLUDE "Animations_General.txt"
 #INCLUDE "Animations_WallClimbing.txt"
 #INCLUDE "Animations_CrawlspaceFlexibility.txt"
+#INCLUDE "Animations_Ladders.txt"
+#INCLUDE "Animations_WallKicking.txt"
+;#INCLUDE "Animations_StanceToHang.txt" ; BROKEN for some reason
+#INCLUDE "Animations_SkipRunBack.txt"
+#INCLUDE "Animations_HorizontalPoles.txt"
+;#INCLUDE "Animations_Stealth.txt" ; WIP - with basic implementation (replacing Walk for now)
+#INCLUDE "General.txt"
 #INCLUDE "Inventory.txt"

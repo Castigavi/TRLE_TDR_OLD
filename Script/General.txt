@@ -1,0 +1,21 @@
+#DEFINE TDR_TG_BAR1 101
+
+#DEFINE TDR_PAR_BAR1 1
+
+#DEFINE TDR_VAL_BAR1 $1
+
+;================================================================================================
+;Main Bar Graphics
+;================================================================================================
+
+ColorRGB=		1, 128, 128, 128
+TriggerGroup=	TDR_TG_BAR1, $2000, 357, TDR_VAL_BAR1
+Organizer=		3, FO_ENABLED + FO_TICK_TIME, IGNORE, 0, TDR_TG_BAR1
+Parameters=		PARAM_SHOW_SPRITE, TDR_PAR_BAR1, FSS_SHOW_SPRITE_GRID, 30, 30, 64, 64, CUSTOM_SPRITES, 0, 1, 4, 1, IGNORE
+
+ColorRGB=		2, 192, 0, 0
+ColorRGB=		3, 0, 160, 170
+ColorRGB=		4, 0, 100, 0
+Customize=		CUST_BAR,BAR_HEALTH, FBAR_DRAW_ALWAYS, 32, 21, 117, 4, 2, 2, IGNORE
+Customize=		CUST_BAR,BAR_DASH, IGNORE, 32, 30, 117, 4, 4, 4, IGNORE
+Customize=		CUST_BAR,BAR_AIR, FBAR_DRAW_ALWAYS, 32, 30, 117, 4, 3, 3, IGNORE
