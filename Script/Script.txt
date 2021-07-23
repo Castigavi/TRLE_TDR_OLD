@@ -42,7 +42,7 @@ Plugin= 4, Plugin_SlopeFix, IGNORE
 ;--------------------------------------
 
 [Title]
-WindowTitle=	Tomb Raider: The Dark Renaissance
+WindowTitle=	the Dark Renaissance
 #INCLUDE		"Title.txt"
 
 ;--------------------------------------
@@ -50,7 +50,7 @@ WindowTitle=	Tomb Raider: The Dark Renaissance
 ;--------------------------------------
 
 [Level]
-WindowTitle=	Tomb Raider: The Dark Renaissance
+WindowTitle=	the Dark Renaissance
 Name=			TECHDEMO_Lara
 Level=			DATA\DEMO1, 001
 LoadCamera=		100352,-781,982,100352,-585,2048,1

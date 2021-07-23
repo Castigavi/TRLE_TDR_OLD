@@ -3,7 +3,7 @@
   <Name>TRLE_TDR</Name>
   <GameVersion>TRNG</GameVersion>
   <DefaultLanguage>English</DefaultLanguage>
-  <LaunchFilePath>$(ProjectDirectory)\launch.exe</LaunchFilePath>
+  <LaunchFilePath>$(ProjectDirectory)\the Dark Renaissance.exe</LaunchFilePath>
   <ScriptPath>$(ProjectDirectory)\Script</ScriptPath>
   <LevelsPath>$(ProjectDirectory)\Levels</LevelsPath>
   <Levels>
