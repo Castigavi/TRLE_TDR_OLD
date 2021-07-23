@@ -56,14 +56,13 @@ Level=			DATA\DEMO1, 001
 LoadCamera=		100352,-781,982,100352,-585,2048,1
 Horizon=		ENABLED
 
-#INCLUDE "Animations_General.txt"
-#INCLUDE "Animations_WallClimbing.txt"
-#INCLUDE "Animations_CrawlspaceFlexibility.txt"
-#INCLUDE "Animations_Ladders.txt"
-#INCLUDE "Animations_WallKicking.txt"
-;#INCLUDE "Animations_StanceToHang.txt" ; BROKEN for some reason
-#INCLUDE "Animations_SkipRunBack.txt"
-#INCLUDE "Animations_HorizontalPoles.txt"
-;#INCLUDE "Animations_Stealth.txt" ; WIP - with basic implementation (replacing Walk for now)
+#INCLUDE "Animations\General.txt"
+#INCLUDE "Animations\WallClimbing.txt"
+#INCLUDE "Animations\Crawlspace.txt"
+#INCLUDE "Animations\Extra\Ladders.txt"
+#INCLUDE "Animations\Extra\WallKicking.txt"
+#INCLUDE "Animations\Extra\SkipRunBack.txt"
+#INCLUDE "Animations\Extra\HorizontalPoles.txt"
+
 #INCLUDE "General.txt"
 #INCLUDE "Inventory.txt"
