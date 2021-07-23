@@ -13,11 +13,6 @@
       <SpecificFile>$(LatestFile)</SpecificFile>
     </ProjectLevel>
     <ProjectLevel>
-      <Name>Kriegler</Name>
-      <FolderPath>$(ProjectDirectory)\Levels\Kriegler</FolderPath>
-      <SpecificFile>$(LatestFile)</SpecificFile>
-    </ProjectLevel>
-    <ProjectLevel>
       <Name>Demo_Lara</Name>
       <FolderPath>$(ProjectDirectory)\Levels\Demo_Lara</FolderPath>
       <SpecificFile>$(LatestFile)</SpecificFile>
