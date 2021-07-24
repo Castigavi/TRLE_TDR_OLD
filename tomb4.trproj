@@ -8,13 +8,33 @@
   <LevelsPath>$(ProjectDirectory)\Levels</LevelsPath>
   <Levels>
     <ProjectLevel>
-      <Name>Title</Name>
-      <FolderPath>$(ProjectDirectory)\Levels\Title</FolderPath>
+      <Name>Demo_Lara</Name>
+      <FolderPath>$(ProjectDirectory)\Levels\Demo_Lara</FolderPath>
       <SpecificFile>$(LatestFile)</SpecificFile>
     </ProjectLevel>
     <ProjectLevel>
-      <Name>Demo_Lara</Name>
-      <FolderPath>$(ProjectDirectory)\Levels\Demo_Lara</FolderPath>
+      <Name>0_Title</Name>
+      <FolderPath>$(ProjectDirectory)\Levels\0_Title</FolderPath>
+      <SpecificFile>$(LatestFile)</SpecificFile>
+    </ProjectLevel>
+    <ProjectLevel>
+      <Name>1_Castle</Name>
+      <FolderPath>$(ProjectDirectory)\Levels\1_Castle</FolderPath>
+      <SpecificFile>$(LatestFile)</SpecificFile>
+    </ProjectLevel>
+    <ProjectLevel>
+      <Name>2_Cennet</Name>
+      <FolderPath>$(ProjectDirectory)\Levels\2_Cennet</FolderPath>
+      <SpecificFile>$(LatestFile)</SpecificFile>
+    </ProjectLevel>
+    <ProjectLevel>
+      <Name>3_Lab</Name>
+      <FolderPath>$(ProjectDirectory)\Levels\3_Lab</FolderPath>
+      <SpecificFile>$(LatestFile)</SpecificFile>
+    </ProjectLevel>
+    <ProjectLevel>
+      <Name>4_Zeno</Name>
+      <FolderPath>$(ProjectDirectory)\Levels\4_Zeno</FolderPath>
       <SpecificFile>$(LatestFile)</SpecificFile>
     </ProjectLevel>
   </Levels>

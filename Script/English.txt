@@ -7,10 +7,10 @@ Legend Message 01
 Legend Message 02
 Title Load Screen
 the Dark Renaissance
-Castle Kriegler
-The Sunken City of Cennet
-The Zenoath
-The Lost Valley
+the Castle Kriegler
+the Sunken City of Cennet
+the Dread Palace of Ghemal
+Eckhardt's Laboratory
 Himalayan Precipice
 Beneath the Great Pyramid
 Dread Palace Ghemal
@@ -19,10 +19,10 @@ TECHDEMO_Kurtis
 Kriegler
 Demo_Lara
 Demo_Lara
-Level Name 14
-Level Name 15
-Level Name 16
-Level Name 17
+1_Castle
+2_Cennet
+3_Lab
+4_Zeno
 Level Name 18
 Level Name 19
 Level Name 20

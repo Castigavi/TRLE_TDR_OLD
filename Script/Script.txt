@@ -66,3 +66,75 @@ Horizon=		ENABLED
 
 #INCLUDE "General.txt"
 #INCLUDE "Inventory.txt"
+
+[Level]
+WindowTitle= the Dark Renaissance
+Name= the Castle Kriegler
+Level= DATA\1_CASTLE, 110
+LoadCamera= 0, 0, 0, 0, 0, 0, 0
+Horizon= ENABLED
+
+#INCLUDE "Animations\General.txt"
+#INCLUDE "Animations\WallClimbing.txt"
+#INCLUDE "Animations\Crawlspace.txt"
+#INCLUDE "Animations\Extra\Ladders.txt"
+#INCLUDE "Animations\Extra\WallKicking.txt"
+#INCLUDE "Animations\Extra\SkipRunBack.txt"
+#INCLUDE "Animations\Extra\HorizontalPoles.txt"
+
+#INCLUDE "General.txt"
+#INCLUDE "Inventory.txt"
+
+[Level]
+WindowTitle= the Dark Renaissance
+Name= the Sunken City of Cennet
+Level= DATA\2_CENNET, 110
+LoadCamera= 0, 0, 0, 0, 0, 0, 0
+Horizon= ENABLED
+
+#INCLUDE "Animations\General.txt"
+#INCLUDE "Animations\WallClimbing.txt"
+#INCLUDE "Animations\Crawlspace.txt"
+#INCLUDE "Animations\Extra\Ladders.txt"
+#INCLUDE "Animations\Extra\WallKicking.txt"
+#INCLUDE "Animations\Extra\SkipRunBack.txt"
+#INCLUDE "Animations\Extra\HorizontalPoles.txt"
+
+#INCLUDE "General.txt"
+#INCLUDE "Inventory.txt"
+
+[Level]
+WindowTitle= the Dark Renaissance
+Name= Eckhardt's Laboratory
+Level= DATA\3_LAB, 110
+LoadCamera= 0, 0, 0, 0, 0, 0, 0
+Horizon= ENABLED
+
+#INCLUDE "Animations\General.txt"
+#INCLUDE "Animations\WallClimbing.txt"
+#INCLUDE "Animations\Crawlspace.txt"
+#INCLUDE "Animations\Extra\Ladders.txt"
+#INCLUDE "Animations\Extra\WallKicking.txt"
+#INCLUDE "Animations\Extra\SkipRunBack.txt"
+#INCLUDE "Animations\Extra\HorizontalPoles.txt"
+
+#INCLUDE "General.txt"
+#INCLUDE "Inventory.txt"
+
+[Level]
+WindowTitle= the Dark Renaissance
+Name= the Dread Palace of Ghemal
+Level= DATA\4_ZENO, 110
+LoadCamera= 0, 0, 0, 0, 0, 0, 0
+Horizon= ENABLED
+
+#INCLUDE "Animations\General.txt"
+#INCLUDE "Animations\WallClimbing.txt"
+#INCLUDE "Animations\Crawlspace.txt"
+#INCLUDE "Animations\Extra\Ladders.txt"
+#INCLUDE "Animations\Extra\WallKicking.txt"
+#INCLUDE "Animations\Extra\SkipRunBack.txt"
+#INCLUDE "Animations\Extra\HorizontalPoles.txt"
+
+#INCLUDE "General.txt"
+#INCLUDE "Inventory.txt"
