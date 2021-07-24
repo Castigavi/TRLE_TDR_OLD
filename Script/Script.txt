@@ -66,6 +66,7 @@ Horizon=		ENABLED
 
 #INCLUDE "General.txt"
 #INCLUDE "Inventory.txt"
+#INCLUDE "demo_lara.txt"
 
 [Level]
 WindowTitle= the Dark Renaissance
