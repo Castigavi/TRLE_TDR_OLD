@@ -1,5 +1,5 @@
 LoadCamera=	84246, -533, 78233, 81622, -1514, 78208, 40					;Src x,y,z target x,y,z, room
-Level=		DATA\TITLE, 000
+Level=		DATA\0_TITLE, 000
 LevelFarView=	127
 
 ColorRGB=		1, 40, 140, 150

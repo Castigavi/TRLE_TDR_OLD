@@ -8,18 +8,13 @@
   <LevelsPath>$(ProjectDirectory)\Levels</LevelsPath>
   <Levels>
     <ProjectLevel>
-      <Name>Demo_Lara</Name>
-      <FolderPath>$(ProjectDirectory)\Levels\Demo_Lara</FolderPath>
-      <SpecificFile>$(LatestFile)</SpecificFile>
-    </ProjectLevel>
-    <ProjectLevel>
-      <Name>0_Title</Name>
-      <FolderPath>$(ProjectDirectory)\Levels\0_Title</FolderPath>
-      <SpecificFile>$(LatestFile)</SpecificFile>
-    </ProjectLevel>
-    <ProjectLevel>
       <Name>0_TITLE</Name>
       <FolderPath>$(ProjectDirectory)\Levels\0_TITLE</FolderPath>
+      <SpecificFile>$(LatestFile)</SpecificFile>
+    </ProjectLevel>
+    <ProjectLevel>
+      <Name>0_DEMO_LARA</Name>
+      <FolderPath>$(ProjectDirectory)\Levels\0_DEMO_LARA</FolderPath>
       <SpecificFile>$(LatestFile)</SpecificFile>
     </ProjectLevel>
     <ProjectLevel>

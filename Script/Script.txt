@@ -56,7 +56,7 @@ WindowTitle=	the Dark Renaissance
 
 WindowTitle=	the Dark Renaissance
 Name= TECHDEMO_Lara
-Level= DATA\DEMO1, 001
+Level= DATA\0_DEMO_LARA, 001
 LoadCamera= 100352,-781,982,100352,-585,2048,1
 Horizon= ENABLED
 
