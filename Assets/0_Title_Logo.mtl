@@ -1,35 +1,35 @@
-# Blender MTL File: 'Bloodsport.blend'
+# Blender MTL File: 'None'
 # Material Count: 3
 
-newmtl 0_Title_LogoA
+newmtl TeOp_0
 Ns 0.000000
 Ka 1.000000 1.000000 1.000000
-Kd 0.800000 0.800000 0.800000
-Ks 0.000000 0.000000 0.000000
+Kd 1.000000 1.000000 1.000000
+Ks 1.000000 1.000000 1.000000
 Ke 0.000000 0.000000 0.000000
-Ni 1.450000
+Ni 1.000000
 d 1.000000
-illum 1
-map_Kd 0_Title_LogoA.png
+illum 2
+map_Kd 0_Title_Logo1.png
 
-newmtl 0_Title_LogoB
+newmtl TeOp_0.001
 Ns 0.000000
 Ka 1.000000 1.000000 1.000000
-Kd 0.800000 0.800000 0.800000
-Ks 0.000000 0.000000 0.000000
+Kd 1.000000 1.000000 1.000000
+Ks 1.000000 1.000000 1.000000
 Ke 0.000000 0.000000 0.000000
-Ni 1.450000
+Ni 1.000000
 d 1.000000
-illum 1
-map_Kd 0_Title_LogoB.png
+illum 2
+map_Kd 0_Title_Logo2.png
 
-newmtl 0_Title_LogoC
+newmtl TeOp_0.002
 Ns 0.000000
 Ka 1.000000 1.000000 1.000000
-Kd 0.800000 0.800000 0.800000
-Ks 0.000000 0.000000 0.000000
+Kd 1.000000 1.000000 1.000000
+Ks 1.000000 1.000000 1.000000
 Ke 0.000000 0.000000 0.000000
-Ni 1.450000
+Ni 1.000000
 d 1.000000
-illum 1
-map_Kd 0_Title_LogoC.png
+illum 2
+map_Kd 0_Title_Logo3.png
