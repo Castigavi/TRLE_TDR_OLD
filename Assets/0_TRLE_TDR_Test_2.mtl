@@ -1,0 +1,24 @@
+# Blender MTL File: '0_TRLE_TDR.blend'
+# Material Count: 2
+
+newmtl Old_Arch
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Kd 0.800000 0.800000 0.800000
+Ks 0.000000 0.000000 0.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 1
+map_Kd E:\\Users\\HERA\\Resources\\dark messiah png\\generic\\l04\\tdr_test_oldarc.png
+
+newmtl Old_Stone
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Kd 0.800000 0.800000 0.800000
+Ks 0.000000 0.000000 0.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 1
+map_Kd E:\\Users\\HERA\\Resources\\dark messiah png\\generic\\l04\\tdr_test_oldstone.png

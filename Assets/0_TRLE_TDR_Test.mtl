@@ -1,7 +1,7 @@
 # Blender MTL File: '0_TRLE_TDR.blend'
-# Material Count: 2
+# Material Count: 3
 
-newmtl Material
+newmtl Old_Arch
 Ns 0.000000
 Ka 1.000000 1.000000 1.000000
 Kd 0.800000 0.800000 0.800000
@@ -10,9 +10,9 @@ Ke 0.000000 0.000000 0.000000
 Ni 1.450000
 d 1.000000
 illum 1
-map_Kd 1_BAVARIAN\\Resources\\[Sasuke-Bby] SH2 Toluca Parking\\4654.png
+map_Kd E:\\Users\\HERA\\Resources\\dark messiah png\\generic\\l04\\tdr_test_oldarc.png
 
-newmtl Material.001
+newmtl Old_Arch_IN
 Ns 0.000000
 Ka 1.000000 1.000000 1.000000
 Kd 0.800000 0.800000 0.800000
@@ -21,4 +21,15 @@ Ke 0.000000 0.000000 0.000000
 Ni 1.450000
 d 1.000000
 illum 1
-map_Kd 1_BAVARIAN\\Resources\\[Sasuke-Bby] SH2 Toluca Parking\\4652.png
+map_Kd E:\\Users\\HERA\\Resources\\dark messiah png\\generic\\l04\\tdr_test_oldarc_in.png
+
+newmtl Old_Stone
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Kd 0.800000 0.800000 0.800000
+Ks 0.000000 0.000000 0.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 1
+map_Kd E:\\Users\\HERA\\Resources\\dark messiah png\\generic\\l04\\tdr_test_oldstone.png
