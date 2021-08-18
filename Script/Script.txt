@@ -32,6 +32,7 @@ Title= ENABLED
 PlayAnyLevel= ENABLED
 LoadSave= ENABLED
 FlyCheat= ENABLED
+WorldFarView=127
 Plugin= 1, Plugin_AutomaticFov, IGNORE
 Plugin= 2, Plugin_ChocolateFanFlareSFX, IGNORE
 Plugin= 3, Plugin_ClassicInventory, IGNORE
@@ -126,6 +127,7 @@ WindowTitle= the Dark Renaissance
 Name= Foundry of the Neo-Nephilim
 Level= DATA\3_FOUNDRY, 110
 LoadCamera= 0, 0, 0, 0, 0, 0, 0
+Customize=			CUST_FIX_BUGS, BUGF_TRANSPARENT_WHITE_ON_FOG
 Horizon= ENABLED
 
 #INCLUDE "Animations\General.txt"
@@ -138,6 +140,7 @@ Horizon= ENABLED
 
 #INCLUDE "General.txt"
 #INCLUDE "Inventory.txt"
+#INCLUDE "3_FOUNDRY.txt"
 
 [Level]
 
