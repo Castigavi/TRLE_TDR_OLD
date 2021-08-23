@@ -6,6 +6,14 @@
 #DEFINE WOLF_ANIM_LARA_HIT_FRONT_P1 656
 #DEFINE WOLF_ANIM_LARA_HIT_FRONT_P2 657
 
+
+#DEFINE WOLF_ANIM_LARA_HIT_BACK 700
+#DEFINE WOLF_ANIM_LARA_HIT_BACK_LAND_P1 702
+#DEFINE WOLF_ANIM_LARA_HIT_BACK_TO_ROLL 706
+
+#DEFINE WOLF_ANIM_LARA_HIT_FRONT_P1 656 ; 656 is temporary (reusing AOD's big hit animation)
+
+
 ; GT approach
 
 ;; -- Making wolves bring Lara down
@@ -30,12 +38,9 @@
 ; Anim= command approach
 
 Animation=	WOLF_ANIM_LARA_HIT_FRONT_P1, >
-	IGNORE, >
-	IGNORE, >
+	IGNORE, IGNORE, >
 	FAN_SET_FREE_HANDS_TEMP, >
-	ENV_MULT_CONDITION, >
-	WOLF_MEC_LARA_ON_LAND, >
-	IGNORE, >
+	ENV_MULT_CONDITION, WOLF_MEC_LARA_ON_LAND, IGNORE, >
 	IGNORE
 
 TriggerGroup=	WOLF_TG_TRIGGER_LARA_HIT_ANIM, >
@@ -88,3 +93,54 @@ MultEnvCondition=	WOLF_MEC_LARA_ON_LAND, >
 ; <&> : Multiple condition of <#>MultEnvCondition script command in (E)way
 ; (E) :  In AND way. (All ENV conditions have to be true)
 ; Values to add in script command: $8000, 2, $10
+
+
+
+
+
+
+
+
+
+
+#DEFINE	KEY_NUMPAD_2		80
+#DEFINE	KEY_NUMPAD_4		75
+#DEFINE	KEY_NUMPAD_6		77
+#DEFINE	KEY_NUMPAD_8		72
+
+
+
+; ---- Medium hit test ----
+
+; -- Medium hit back --
+Animation=	WOLF_ANIM_LARA_HIT_BACK, >
+	KEY_NUMPAD_2, IGNORE, >
+	FAN_KEYS_AS_SCANCODE, >
+	IGNORE, IGNORE, IGNORE, >
+	>
+	STATE_STOP, STATE_RUN, STATE_WALK, >
+	STATE_BACK, STATE_FAST_BACK, >
+	STATE_TURN_LEFT, STATE_TURN_RIGHT, STATE_FAST_TURN, >
+	STATE_STEP_LEFT, STATE_STEP_RIGHT
+
+; -- Medium hit back to Roll (quick recover) --
+Animation=	WOLF_ANIM_LARA_HIT_BACK_TO_ROLL, >
+	KEY1_JUMP, IGNORE, >
+	IGNORE, >
+	ENV_FRAME_NUMBER, 0, IGNORE, >
+	>
+	-WOLF_ANIM_LARA_HIT_BACK_LAND_P1
+	
+
+
+; -- Medium hit front --
+Animation=	WOLF_ANIM_LARA_HIT_FRONT_P1, >
+	KEY_NUMPAD_8, IGNORE, >
+	FAN_KEYS_AS_SCANCODE, >
+	IGNORE, IGNORE, IGNORE, >
+	>
+	STATE_STOP, STATE_RUN, STATE_WALK, >
+	STATE_BACK, STATE_FAST_BACK, >
+	STATE_TURN_LEFT, STATE_TURN_RIGHT, STATE_FAST_TURN, >
+	STATE_STEP_LEFT, STATE_STEP_RIGHT
+
