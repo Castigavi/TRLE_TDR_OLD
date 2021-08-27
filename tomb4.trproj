@@ -28,8 +28,8 @@
       <SpecificFile>$(LatestFile)</SpecificFile>
     </ProjectLevel>
     <ProjectLevel>
-      <Name>3_FOUNDRY</Name>
-      <FolderPath>$(ProjectDirectory)\Levels\3_FOUNDRY</FolderPath>
+      <Name>3_GIZLEME</Name>
+      <FolderPath>$(ProjectDirectory)\Levels\3_GIZLEME</FolderPath>
       <SpecificFile>$(LatestFile)</SpecificFile>
     </ProjectLevel>
     <ProjectLevel>

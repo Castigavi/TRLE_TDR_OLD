@@ -125,7 +125,7 @@ Horizon= ENABLED
 
 WindowTitle= the Dark Renaissance
 Name= Foundry of the Neo-Nephilim
-Level= DATA\3_FOUNDRY, 110
+Level= DATA\3_GIZLEME, 110
 LoadCamera= 0, 0, 0, 0, 0, 0, 0
 Customize=			CUST_FIX_BUGS, BUGF_TRANSPARENT_WHITE_ON_FOG
 Horizon= ENABLED
@@ -140,7 +140,7 @@ Horizon= ENABLED
 
 #INCLUDE "General.txt"
 #INCLUDE "Inventory.txt"
-#INCLUDE "3_FOUNDRY.txt"
+#INCLUDE "3_GIZLEME.txt"
 
 [Level]
 
