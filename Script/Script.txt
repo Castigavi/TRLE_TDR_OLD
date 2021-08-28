@@ -1,6 +1,7 @@
 ﻿
 ; 1-100 = range of TRIGGERGROUPS, GLOBALTRIGGERS and MultEnvConditions reserved for ANIMATIONS
 ; 1-99 = range of ORGANIZERS, PARAMETERS and other STUFF reserved for GLOBAL scripts
+; FOG ranges: 0 = black; 1 = WATER; 2 = BAVARIAN; 3 = GOBEKLI; 4 = GIZLEME; 5 = RITUAL
 
 ;--------------------------------------
 ; Platform Definitions
@@ -82,7 +83,6 @@ WindowTitle= the Dark Renaissance
 Name= the Schloss Kriegler
 Level= DATA\1_BAVARIAN, 110
 LoadCamera= 0, 0, 0, 0, 0, 0, 0
-Horizon= ENABLED
 
 #INCLUDE "Animations\General.txt"
 #INCLUDE "Animations\WallClimbing.txt"
@@ -94,6 +94,7 @@ Horizon= ENABLED
 
 #INCLUDE "General.txt"
 #INCLUDE "Inventory.txt"
+#INCLUDE "1_BAVARIAN.txt"
 
 [Level]
 

@@ -18,11 +18,6 @@
       <SpecificFile>$(LatestFile)</SpecificFile>
     </ProjectLevel>
     <ProjectLevel>
-      <Name>1_BAVARIAN</Name>
-      <FolderPath>$(ProjectDirectory)\Levels\1_BAVARIAN</FolderPath>
-      <SpecificFile>$(LatestFile)</SpecificFile>
-    </ProjectLevel>
-    <ProjectLevel>
       <Name>2_GOBEKLI</Name>
       <FolderPath>$(ProjectDirectory)\Levels\2_GOBEKLI</FolderPath>
       <SpecificFile>$(LatestFile)</SpecificFile>
