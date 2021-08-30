@@ -1,0 +1,57 @@
+# Exported by Tomb Editor 1.4.0.0
+
+newmtl TeOp_0
+    Ka 1.000000 1.000000 1.000000
+    Kd 1.000000 1.000000 1.000000
+    Ni 1.000000
+    Ns 0.000000
+    d 1.000000
+    illum 2
+    map_Ka Mesh_98_0.png
+    map_Kd Mesh_98_0.png
+
+
+newmtl TeOp_1
+    Ka 1.000000 1.000000 1.000000
+    Kd 1.000000 1.000000 1.000000
+    Ni 1.000000
+    Ns 0.000000
+    d 1.000000
+    illum 2
+    map_Ka Mesh_98_1.png
+    map_Kd Mesh_98_1.png
+
+
+newmtl TeOp_2
+    Ka 1.000000 1.000000 1.000000
+    Kd 1.000000 1.000000 1.000000
+    Ni 1.000000
+    Ns 0.000000
+    d 1.000000
+    illum 2
+    map_Ka Mesh_98_2.png
+    map_Kd Mesh_98_2.png
+
+
+newmtl TeOp_3
+    Ka 1.000000 1.000000 1.000000
+    Kd 1.000000 1.000000 1.000000
+    Ni 1.000000
+    Ns 0.000000
+    d 1.000000
+    illum 2
+    map_Ka Mesh_98_3.png
+    map_Kd Mesh_98_3.png
+
+
+newmtl TeOp_4
+    Ka 1.000000 1.000000 1.000000
+    Kd 1.000000 1.000000 1.000000
+    Ni 1.000000
+    Ns 0.000000
+    d 1.000000
+    illum 2
+    map_Ka Mesh_98_4.png
+    map_Kd Mesh_98_4.png
+
+
