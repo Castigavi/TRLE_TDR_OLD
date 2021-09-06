@@ -81,7 +81,7 @@ Horizon= ENABLED
 
 WindowTitle= the Dark Renaissance
 Name= the Schloss Kriegler
-Level= DATA\1_BAVARIAN, 110
+Level= DATA\1_BAVARIAN, 001
 LoadCamera= 0, 0, 0, 0, 0, 0, 0
 
 #INCLUDE "Animations\General.txt"
