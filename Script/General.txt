@@ -1,8 +1,19 @@
-#DEFINE TDR_TG_BAR1 101
+#DEFINE TDR_FOV_DISABLE 101
+#DEFINE TDR_FOV_ENABLE 102
+#DEFINE TDR_GT_FOV1 101
+
+#DEFINE TDR_TG_BAR1 103
 
 #DEFINE TDR_PAR_BAR1 1
 
 #DEFINE TDR_VAL_BAR1 $1
+
+;================================================================================================
+;Enable FOV back
+;================================================================================================
+TriggerGroup=	TDR_FOV_DISABLE, $032000, 4, $0
+TriggerGroup=	TDR_FOV_ENABLE, $032000, 3, $0
+GlobalTrigger= TDR_GT_FOV1, IGNORE, GT_ALWAYS, -1, -1, 102, -1
 
 ;================================================================================================
 ;Main Bar Graphics
