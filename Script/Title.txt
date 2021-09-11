@@ -50,4 +50,4 @@ GlobalTrigger=	1, FGT_SINGLE_SHOT, GT_TITLE_SCREEN, TSCR_MAIN_TITLES, -1, 1, 1
 
 TriggerGroup=	2, $032000, 4, $0
 TriggerGroup=	3, $032000, 3, $0
-GlobalTrigger=	2, -1, GT_TITLE_SCREEN, TSCR_MAIN_TITLES, -1, 2, -1
+GlobalTrigger=	2, -1, GT_ALWAYS, -1, -1, 2, -1
